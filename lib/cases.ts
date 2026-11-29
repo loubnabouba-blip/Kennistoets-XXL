@@ -1007,6 +1007,125 @@ export const CASUS_POOL: Casus[] = [
       },
     ],
   },
+  {
+    id: "c9-aanhouding-bevel",
+    titel: "Fietsendief op het perron: bevel kan niet worden afgewacht",
+    niveau: ["agent", "gemengd"],
+    wetten: ["sv", "sr"],
+    vraag:
+      "Mag agent Lisa Tim (31) aanhouden en op grond waarvan? Werk de vijf aspecten uit.",
+    situatie: [
+      "Gisteren is bij het station een e-bike gestolen. Op de aangifte staan camerabeelden van de dader. Er is nog geen aanhoudingsbevel gegeven.",
+      "Vandaag staat agent Lisa op het perron. Zij herkent Tim (31) van de camerabeelden. Tim ziet haar, loopt naar een trein die over een minuut vertrekt en stapt in. De dienstdoende hulpofficier en de officier van justitie zijn in die minuut niet te bereiken.",
+    ],
+    bijlage: {
+      titel: "Aantekening agent (fictief)",
+      inhoud:
+        "Perron 2, 17.52 uur: man op camerabeelden aangifte e-bike (gisteren) herkend. Man loopt weg richting trein, vertrek 17.53 uur. Meldkamer geprobeerd voor hulpofficier: geen contact binnen de minuut.",
+    },
+    uitspraken: [],
+    aspecten: [
+      {
+        key: "grondslag",
+        modelantwoord:
+          "De grondslag is art. 54 Sv. Het feit is gisteren gepleegd, dus er is geen ontdekking op heterdaad (art. 128 lid 1 Sv) en art. 53 helpt hier niet. Normaal is de opsporingsambtenaar op bevel van de officier van justitie bevoegd (lid 1). Kan dat bevel niet worden afgewacht, dan komt de bevoegdheid toe aan de hulpofficier van justitie (lid 3). Kan ook het bevel van de hulpofficier niet worden afgewacht, dan is de opsporingsambtenaar zelf bevoegd (lid 4). Dat laatste geldt hier.",
+        kernpunten: [
+          {
+            id: "c9-g1",
+            label: "Art. 54 Sv, buiten heterdaad; lid 4 als de bevelen niet kunnen worden afgewacht",
+            patronen: ["54", "lid 4", "vierde lid"],
+            toelichting:
+              "Buiten ontdekking op heterdaad is art. 54 Sv de grondslag. Lid 4: is het bevel van de officier van justitie of de hulpofficier van justitie niet af te wachten, dan is de opsporingsambtenaar zelf bevoegd.",
+            bronIds: ["sv-54-4", "sv-54-1"],
+          },
+          {
+            id: "c9-g2",
+            label: "Trapsgewijs: eerst officier (lid 1), dan hulpofficier (lid 3), dan opsporingsambtenaar (lid 4)",
+            patronen: ["lid 1", "lid 3", "hulpofficier", "officier van justitie", "bevel"],
+            toelichting:
+              "Art. 54 werkt in drie stappen: bevel van de officier van justitie (lid 1), bevoegdheid van de hulpofficier als dat bevel niet kan worden afgewacht (lid 3), en pas daarna de opsporingsambtenaar zelf (lid 4).",
+            bronIds: ["sv-54-1", "sv-54-3", "sv-54-4"],
+          },
+        ],
+      },
+      {
+        key: "verdenking",
+        modelantwoord:
+          "Tim is verdachte van diefstal (art. 310 Sr), een misdrijf. Daarop is gevangenisstraf van ten hoogste vier jaren gesteld; art. 67 lid 1 onder a Sv noemt misdrijven waarop gevangenisstraf van vier jaren of meer is gesteld. Dat is een misdrijf waarvoor voorlopige hechtenis is toegelaten, zoals art. 54 lid 1 eist. Er is een redelijk vermoeden van schuld (art. 27 lid 1 Sv): Lisa herkent Tim van de camerabeelden.",
+        kernpunten: [
+          {
+            id: "c9-v1",
+            label: "Misdrijf waarvoor voorlopige hechtenis is toegelaten (art. 310 Sr, art. 67 lid 1 onder a Sv)",
+            patronen: ["voorlopige hechtenis", "67", "vier jaar", "vier jaren", "310", "diefstal"],
+            toelichting:
+              "Art. 54 lid 1 vereist een misdrijf waarvoor voorlopige hechtenis is toegelaten. Diefstal (art. 310 Sr, ten hoogste vier jaren) valt onder art. 67 lid 1 onder a Sv.",
+            bronIds: ["sv-54-1", "sv-67-1", "sr-310"],
+          },
+          {
+            id: "c9-v2",
+            label: "Redelijk vermoeden van schuld (art. 27 Sv)",
+            patronen: ["redelijk vermoeden", "art\\. 27", "herken", "camerabeeld"],
+            toelichting:
+              "Art. 27 lid 1 Sv: een redelijk vermoeden van schuld uit feiten of omstandigheden. Hier: herkenning van Tim op de camerabeelden van de aangifte.",
+            bronIds: ["sv-27-1"],
+          },
+        ],
+      },
+      {
+        key: "bevoegd",
+        modelantwoord:
+          "Lisa is opsporingsambtenaar. Normaal heeft zij een bevel van de officier van justitie nodig (lid 1). Dat bevel en dat van de hulpofficier zijn binnen de minuut niet te krijgen, dus is Lisa zelf bevoegd (lid 4). Zij had dus niet eerst een hulpofficier hoeven te vinden.",
+        kernpunten: [
+          {
+            id: "c9-b1",
+            label: "Opsporingsambtenaar zelf bevoegd als bevel niet kan worden afgewacht (lid 4)",
+            patronen: ["opsporingsambtenaar", "agent", "lid 4", "niet kan worden afgewacht", "niet af te wachten", "zelf bevoegd"],
+            toelichting:
+              "Art. 54 lid 4 Sv: is het bevel van de officier of de hulpofficier niet af te wachten, dan is de opsporingsambtenaar zelf bevoegd de verdachte aan te houden.",
+            bronIds: ["sv-54-4"],
+          },
+        ],
+      },
+      {
+        key: "vorm",
+        modelantwoord:
+          "Lisa houdt Tim aan teneinde hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie (lid 4). Had de officier van justitie het bevel mondeling gegeven, dan moest dat nadien in het proces-verbaal worden vermeld (lid 2). Heeft de hulpofficier het bevel gegeven (lid 3), dan geeft hij onverwijld kennis aan de officier van justitie.",
+        kernpunten: [
+          {
+            id: "c9-f1",
+            label: "Aanhouden om ten spoedigste voor te geleiden aan HOvJ/OvJ",
+            patronen: ["ten spoedigste", "voorgeleid", "voorgeleiding", "voorleiden", "hulpofficier", "hovj"],
+            toelichting:
+              "Art. 54 lid 4 Sv: de aanhouding is bedoeld om de verdachte ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie.",
+            bronIds: ["sv-54-4"],
+          },
+          {
+            id: "c9-f2",
+            label: "Mondeling bevel: nadien vermelden in het proces-verbaal (lid 2)",
+            patronen: ["proces-verbaal", "proces verbaal", "mondeling", "lid 2"],
+            toelichting:
+              "Art. 54 lid 2 Sv: het bevel tot aanhouding kan mondeling of schriftelijk worden gegeven; een mondeling bevel wordt nadien in het proces-verbaal vermeld.",
+            bronIds: ["sv-54-2"],
+          },
+        ],
+      },
+      {
+        key: "proportionaliteit",
+        modelantwoord:
+          "De trapsgewijze opbouw van art. 54 is zelf een vorm van subsidiariteit: de opsporingsambtenaar mag zonder bevel alleen aanhouden als het bevel van de officier of de hulpofficier niet kan worden afgewacht (lid 4). Hier is dat zo omdat de trein over een minuut vertrekt en niemand bereikbaar is. Had Lisa het bevel wel kunnen afwachten, dan had zij dat moeten doen.",
+        kernpunten: [
+          {
+            id: "c9-p1",
+            label: "Zonder bevel alleen als afwachten niet kan (subsidiariteit)",
+            patronen: ["subsidiar", "proportion", "niet kan worden afgewacht", "niet af te wachten", "afwacht", "bereikbaar", "vertrek"],
+            toelichting:
+              "Art. 54 lid 4 Sv geeft de opsporingsambtenaar de bevoegdheid alleen als het bevel van de officier of de hulpofficier niet kan worden afgewacht. Zodra een bevel wel te krijgen is, gaat dat voor.",
+            bronIds: ["sv-54-4", "sv-54-3"],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export const getCasus = (id: string) => CASUS_POOL.find((c) => c.id === id);

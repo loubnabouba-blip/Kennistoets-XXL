@@ -156,6 +156,67 @@ export const BRONNEN: BronArtikel[] = [
     peildatum: "2026-07-01",
     url: wettenUrl(SV, "128"),
   },
+  // ---------- Sv: aanhouding buiten heterdaad ----------
+  {
+    id: "sv-54-1",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "54",
+    lid: "1",
+    tekst:
+      "Buiten het geval van ontdekking op heterdaad is de opsporingsambtenaar op bevel van de officier van justitie bevoegd de verdachte van een misdrijf waarvoor voorlopige hechtenis is toegelaten, aan te houden teneinde hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "54"),
+  },
+  {
+    id: "sv-54-2",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "54",
+    lid: "2",
+    tekst:
+      "Het bevel tot aanhouding kan door de officier van justitie mondeling of schriftelijk worden gegeven. Indien het mondeling wordt gegeven, wordt het nadien in het proces-verbaal vermeld.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "54"),
+  },
+  {
+    id: "sv-54-3",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "54",
+    lid: "3",
+    tekst:
+      "Indien het bevel van de officier van justitie niet kan worden afgewacht, komt de in het eerste lid bedoelde bevoegdheid toe aan de hulpofficier van justitie. De hulpofficier van justitie geeft van de aanhouding onverwijld schriftelijk of mondeling kennis aan de officier van justitie. Het tweede lid is van overeenkomstige toepassing.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "54"),
+  },
+  {
+    id: "sv-54-4",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "54",
+    lid: "4",
+    tekst:
+      "Indien het bevel van de officier van justitie of de hulpofficier van justitie niet kan worden afgewacht, is de opsporingsambtenaar bevoegd de verdachte aan te houden teneinde hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "54"),
+  },
+  {
+    id: "sv-67-1",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "67",
+    lid: "1",
+    tekst:
+      "Een bevel tot voorlopige hechtenis kan worden gegeven in geval van verdenking van […] een misdrijf waarop naar de wettelijke omschrijving een gevangenisstraf van vier jaren of meer is gesteld […]",
+    volledig: false,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "67"),
+  },
   // ---------- Sr ----------
   {
     id: "sr-310",

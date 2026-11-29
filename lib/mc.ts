@@ -324,6 +324,43 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
       ["sv-53-4"]
     ),
   },
+  "c9-aanhouding-bevel": {
+    grondslag: q(
+      "Op welke bepaling kan agent Lisa de aanhouding van Tim baseren, nu het feit gisteren is gepleegd?",
+      "Art. 54 Sv (aanhouding buiten het geval van ontdekking op heterdaad), hier lid 4",
+      ["Art. 53 lid 1 Sv, want bij elk misdrijf is een ieder bevoegd aan te houden", "Art. 310 Sr, want die bepaling geeft de aanhoudingsbevoegdheid", "Art. 27 lid 1 Sv, want daar staat wie mag aanhouden"],
+      "Gisteren is niet 'terstond' (art. 128 lid 1 Sv), dus art. 53 geldt niet. Buiten heterdaad regelt art. 54 de aanhouding; lid 4 geldt als de bevelen niet kunnen worden afgewacht.",
+      ["sv-54-4", "sv-128-1"]
+    ),
+    verdenking: q(
+      "Welk soort feit vereist art. 54 lid 1 Sv voor de aanhouding van een verdachte?",
+      "Een misdrijf waarvoor voorlopige hechtenis is toegelaten",
+      ["Elk strafbaar feit, ook een overtreding", "Alleen een misdrijf waarbij de verdachte op heterdaad is betrapt", "Alleen een misdrijf waarvoor de rechter-commissaris al een bevel heeft gegeven"],
+      "Art. 54 lid 1 Sv: de verdachte van een misdrijf waarvoor voorlopige hechtenis is toegelaten. Diefstal (art. 310 Sr, ten hoogste vier jaren) valt onder art. 67 lid 1 onder a Sv.",
+      ["sv-54-1", "sv-67-1"]
+    ),
+    bevoegd: q(
+      "Wie is bevoegd Tim aan te houden als zowel het bevel van de officier van justitie als dat van de hulpofficier niet kan worden afgewacht?",
+      "De opsporingsambtenaar zelf (art. 54 lid 4 Sv)",
+      ["Alleen de hulpofficier van justitie, ook als die niet bereikbaar is", "Een ieder, op grond van art. 53 lid 1 Sv", "Alleen de rechter-commissaris"],
+      "Art. 54 lid 3: eerst de hulpofficier als het bevel van de officier niet kan worden afgewacht; lid 4: daarna de opsporingsambtenaar zelf.",
+      ["sv-54-3", "sv-54-4"]
+    ),
+    vorm: q(
+      "Met welk doel houdt Lisa Tim aan volgens art. 54 lid 4 Sv?",
+      "Om hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie",
+      ["Om hem tot de volgende ochtend in een cel vast te houden", "Om zijn woning te doorzoeken", "Om hem direct aan de rechter-commissaris voor te geleiden"],
+      "Art. 54 lid 4 Sv: aanhouden teneinde hem ten spoedigste voor te geleiden aan de hulpofficier van justitie of de officier van justitie.",
+      ["sv-54-4"]
+    ),
+    proportionaliteit: q(
+      "Wanneer mag de opsporingsambtenaar zonder bevel aanhouden?",
+      "Alleen als het bevel van de officier van justitie of de hulpofficier niet kan worden afgewacht",
+      ["Altijd, zodra een redelijk vermoeden bestaat", "Alleen als de verdachte heeft bekend", "Alleen overdag"],
+      "Art. 54 lid 4 Sv: de bevoegdheid zonder bevel is beperkt tot gevallen waarin afwachten niet kan. Is een bevel wel te krijgen, dan gaat dat voor (subsidiariteit).",
+      ["sv-54-4"]
+    ),
+  },
 };
 
 /** Welke aspecten bij 'mix' als meerkeuze worden gesteld: de kennisvragen. De rest blijft open. */
