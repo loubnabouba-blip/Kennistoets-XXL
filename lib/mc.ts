@@ -361,6 +361,43 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
       ["sv-54-4"]
     ),
   },
+  "c10-achtervolging-ophouden": {
+    grondslag: q(
+      "Op welke bepaling berust de bevoegdheid van agent Bas om de tuin en de woning te betreden om Kai aan te houden?",
+      "Art. 55 lid 2 Sv: iedere opsporingsambtenaar kan ter aanhouding van de verdachte elke plaats betreden",
+      ["Art. 53 lid 1 Sv, want wie mag aanhouden mag ook overal binnengaan", "Art. 56 lid 4 Sv, want dat artikel regelt het betreden van plaatsen", "Art. 2 lid 3 Awbi, want bij heterdaad is nooit een machtiging nodig"],
+      "Art. 55 lid 2 Sv geeft de bevoegdheid tot betreden ter aanhouding. Voor een woning zonder toestemming van de bewoner is daarnaast een schriftelijke machtiging nodig (art. 2 lid 1 Awbi).",
+      ["sv-55-2", "awbi-2-1"]
+    ),
+    verdenking: q(
+      "Welke mate van verdenking eist art. 56 lid 4 Sv voor het onderzoek aan de kleding van een aangehoudene?",
+      "Ernstige bezwaren",
+      ["Een redelijk vermoeden van schuld is voldoende", "Een bekentenis van de verdachte", "Geen verdenking; elke aangehoudene mag altijd aan de kleding worden onderzocht"],
+      "Art. 56 lid 4 Sv: de aangehoudene tegen wie ernstige bezwaren bestaan. Dat is zwaarder dan een redelijk vermoeden van schuld (art. 27 Sv).",
+      ["sv-56-4"]
+    ),
+    bevoegd: q(
+      "Wie mag de woning van mevrouw De Vries zonder haar toestemming betreden om Kai aan te houden?",
+      "Een opsporingsambtenaar, met een schriftelijke machtiging, bijvoorbeeld van de hulpofficier van justitie",
+      ["Ieder die Kai op heterdaad heeft gezien, ook een burger zonder machtiging", "Alleen de rechter-commissaris", "Niemand; een woning mag ter aanhouding nooit zonder toestemming worden betreden"],
+      "Art. 55 lid 1 Sv sluit voor 'ieder' de woning zonder toestemming uit; lid 2 geeft de opsporingsambtenaar de bevoegdheid. Art. 2 lid 1 Awbi vereist een schriftelijke machtiging; art. 3 lid 1 Awbi noemt onder meer de hulpofficier van justitie als bevoegd.",
+      ["sv-55-1", "sv-55-2", "awbi-2-1", "awbi-hovj"]
+    ),
+    vorm: q(
+      "Hoe lang mag Kai ten hoogste worden opgehouden voor onderzoek?",
+      "Ten hoogste negen uur; de tijd tussen middernacht en negen uur 's morgens telt niet mee",
+      ["Ten hoogste zes uur, ongeacht het feit", "Ten hoogste drie dagen", "Zo lang als nodig is voor het onderzoek, zonder maximum"],
+      "Art. 56a lid 2 Sv: negen uur bij een misdrijf waarvoor voorlopige hechtenis is toegelaten (zoals diefstal), anders zes uur. De nacht tussen middernacht en negen uur telt niet mee.",
+      ["sv-56a-2", "sv-67-1"]
+    ),
+    proportionaliteit: q(
+      "Wanneer moet Kai worden vrijgelaten of in verzekering worden gesteld?",
+      "Voor het einde van de periode van ophouden, of zoveel eerder als het onderzoek dat toelaat",
+      ["Pas aan het einde van de volle negen uur", "Pas na toestemming van de rechter-commissaris", "Pas als hij heeft bekend"],
+      "Art. 56a lid 3 Sv: de termijn is een maximum. Zodra het onderzoek het toelaat, volgt invrijheidstelling of inverzekeringstelling.",
+      ["sv-56a-3"]
+    ),
+  },
 };
 
 /** Welke aspecten bij 'mix' als meerkeuze worden gesteld: de kennisvragen. De rest blijft open. */

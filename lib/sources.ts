@@ -217,6 +217,91 @@ export const BRONNEN: BronArtikel[] = [
     peildatum: "2026-07-01",
     url: wettenUrl(SV, "67"),
   },
+  // ---------- Sv: betreden ter aanhouding, ophouden voor onderzoek ----------
+  {
+    id: "sv-55-1",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "55",
+    lid: "1",
+    tekst:
+      "In geval van ontdekking op heeter daad van een misdrijf kan ieder, ter aanhouding van den verdachte, elke plaats betreden, met uitzondering van een woning zonder toestemming van de bewoner en van de plaatsen, genoemd in artikel 12 van de Algemene wet op het binnentreden […]",
+    volledig: false,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "55"),
+  },
+  {
+    id: "sv-55-2",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "55",
+    lid: "2",
+    tekst:
+      "Zoowel in geval van ontdekking op heeter daad als buiten dat geval kan iedere opsporingsambtenaar, ter aanhouding van den verdachte, elke plaats betreden.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "55"),
+  },
+  {
+    id: "sv-56a-1",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "56a",
+    lid: "1",
+    tekst:
+      "Nadat de aangehouden verdachte aan de hulpofficier van justitie of de officier van justitie is voorgeleid, kan deze bevelen dat de verdachte wordt opgehouden voor onderzoek dan wel in vrijheid wordt gesteld. De hulpofficier van justitie kan voorts beslissen om de verdachte onverwijld voor te geleiden aan de officier van justitie.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "56a"),
+  },
+  {
+    id: "sv-56a-2",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "56a",
+    lid: "2",
+    tekst:
+      "De verdachte van een misdrijf waarvoor voorlopige hechtenis is toegelaten kan ten hoogste negen uur worden opgehouden voor onderzoek; de verdachte van een strafbaar feit waarvoor voorlopige hechtenis niet is toegelaten ten hoogste zes uur. De tijd tussen middernacht en negen uur ’s morgens wordt voor de berekening van deze termijnen niet meegerekend. De ophouding vindt plaats in het belang van het onderzoek.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "56a"),
+  },
+  {
+    id: "sv-56a-3",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "56a",
+    lid: "3",
+    tekst:
+      "Voor het einde van de periode, bedoeld in het tweede lid, of zoveel eerder als het onderzoek dat toelaat, wordt de verdachte in vrijheid gesteld of in verzekering gesteld.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "56a"),
+  },
+  {
+    id: "sv-56a-4",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "56a",
+    lid: "4",
+    tekst:
+      "Het onderzoek, bedoeld in het eerste lid, omvat mede de identificatie van de verdachte, de voorbereidingen voor het verhoor, het verhoor en het uitreiken van mededelingen in persoon over het vervolg van de strafzaak.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "56a"),
+  },
+  {
+    id: "sv-56a-5",
+    wet: "Wetboek van Strafvordering",
+    bwb: SV,
+    artikel: "56a",
+    lid: "5",
+    tekst:
+      "Tijdens het ophouden voor onderzoek wordt de verdachte verhoord op de wijze bepaald in de artikelen 29 en 29a.",
+    volledig: true,
+    peildatum: "2026-07-01",
+    url: wettenUrl(SV, "56a"),
+  },
   // ---------- Sr ----------
   {
     id: "sr-310",

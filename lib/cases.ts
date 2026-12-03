@@ -1126,6 +1126,150 @@ export const CASUS_POOL: Casus[] = [
       },
     ],
   },
+  {
+    id: "c10-achtervolging-ophouden",
+    titel: "Achtervolging door tuin en woning, daarna ophouden voor onderzoek",
+    niveau: ["hovj", "gemengd"],
+    wetten: ["sv", "awbi", "sr"],
+    vraag:
+      "Wat heeft Bas nodig om Kai in de woning aan te houden, mocht hij Kais kleding onderzoeken, en wat kan de hulpofficier van justitie na de voorgeleiding beslissen? Werk de vijf aspecten uit.",
+    situatie: [
+      "Om 14.10 uur zien agenten Bas en Noor hoe Kai (22) met een kniptang het slot van een fiets doorknipt en wegfietst. De fiets is niet van hem. Als Kai de agenten ziet, laat hij de fiets vallen en rent hij via een open hek een achtertuin in.",
+      "Een buurman roept dat Kai via de open achterdeur de woning van mevrouw De Vries in is gerend. Mevrouw De Vries is niet thuis en er is verder niemand in de woning. Er is geen aanwijzing dat iemand in gevaar is. Bas wil achter Kai aan de woning in.",
+      "In de woonkamer houdt Bas Kai aan. Hij onderzoekt direct Kais kleding en vindt de kniptang in zijn jaszak. Om 14.40 uur wordt Kai op het bureau voorgeleid aan hulpofficier van justitie Jansen.",
+    ],
+    bijlage: {
+      titel: "Aantekening agent (fictief)",
+      inhoud:
+        "14.10 uur: man knipt fietsslot door en fietst weg, door ons waargenomen. Vlucht te voet via achtertuin, volgens buurman woning in via achterdeur. Bewoner niet thuis. 14.40 uur: voorgeleid aan HOvJ.",
+    },
+    uitspraken: [],
+    aspecten: [
+      {
+        key: "grondslag",
+        modelantwoord:
+          "Aanhouden: art. 53 lid 1 Sv, want het gaat om ontdekking op heterdaad van diefstal (art. 310 Sr). Betreden van de tuin en de woning ter aanhouding: art. 55 lid 2 Sv, dat iedere opsporingsambtenaar de bevoegdheid geeft elke plaats te betreden ter aanhouding van de verdachte. Voor het binnentreden van de woning zonder toestemming van de bewoner geldt daarnaast art. 2 lid 1 Awbi (schriftelijke machtiging). Onderzoek aan de kleding door Bas: art. 56 lid 4 Sv. Ophouden voor onderzoek na de voorgeleiding: art. 56a lid 1 Sv.",
+        kernpunten: [
+          {
+            id: "c10-g1",
+            label: "Betreden ter aanhouding: art. 55 lid 2 Sv (opsporingsambtenaar, elke plaats)",
+            patronen: ["55", "elke plaats", "betreden"],
+            toelichting:
+              "Art. 55 lid 2 Sv: zowel bij heterdaad als daarbuiten kan iedere opsporingsambtenaar ter aanhouding van de verdachte elke plaats betreden.",
+            bronIds: ["sv-55-2"],
+          },
+          {
+            id: "c10-g2",
+            label: "Woning zonder toestemming: art. 2 lid 1 Awbi",
+            patronen: ["awbi", "binnentreden", "art\\. 2", "artikel 2"],
+            toelichting:
+              "Art. 2 lid 1 Awbi: voor het binnentreden in een woning zonder toestemming van de bewoner is een schriftelijke machtiging vereist.",
+            bronIds: ["awbi-2-1"],
+          },
+          {
+            id: "c10-g3",
+            label: "Kleding onderzoeken: art. 56 lid 4 Sv; ophouden: art. 56a lid 1 Sv",
+            patronen: ["56 lid 4", "56, vierde", "56a", "ophouden", "kleding", "kleeding"],
+            toelichting:
+              "Art. 56 lid 4 Sv geeft de overige opsporingsambtenaren de bevoegdheid de kleding van de aangehoudene te onderzoeken. Art. 56a lid 1 Sv regelt het bevel tot ophouden voor onderzoek na de voorgeleiding.",
+            bronIds: ["sv-56-4", "sv-56a-1"],
+          },
+        ],
+      },
+      {
+        key: "verdenking",
+        modelantwoord:
+          "Er is ontdekking op heterdaad (art. 128 lid 1 Sv): de agenten zagen het doorknippen en wegfietsen zelf. Voor het onderzoek aan de kleding eist art. 56 lid 4 Sv ernstige bezwaren tegen de aangehoudene; die zijn er, omdat de agenten het feit zelf hebben waargenomen. Diefstal (art. 310 Sr, gevangenisstraf van ten hoogste vier jaren) is een misdrijf waarvoor voorlopige hechtenis is toegelaten (art. 67 lid 1 onder a Sv). Dat bepaalt de maximale duur van het ophouden (art. 56a lid 2 Sv).",
+        kernpunten: [
+          {
+            id: "c10-v1",
+            label: "Ernstige bezwaren voor het onderzoek aan de kleding (art. 56 lid 4)",
+            patronen: ["ernstige bezwaren"],
+            toelichting:
+              "Onderzoek aan de kleding vereist ernstige bezwaren, een zwaarder criterium dan een redelijk vermoeden van schuld. Hier: eigen waarneming van het feit door de agenten.",
+            bronIds: ["sv-56-4"],
+          },
+          {
+            id: "c10-v2",
+            label: "Misdrijf waarvoor voorlopige hechtenis is toegelaten (art. 67 lid 1 onder a)",
+            patronen: ["voorlopige hechtenis", "67", "vier jaar", "vier jaren"],
+            toelichting:
+              "Diefstal (art. 310 Sr) valt onder art. 67 lid 1 onder a Sv. Daarom geldt bij ophouden het maximum van negen uur in plaats van zes (art. 56a lid 2).",
+            bronIds: ["sv-67-1", "sr-310", "sv-56a-2"],
+          },
+        ],
+      },
+      {
+        key: "bevoegd",
+        modelantwoord:
+          "Bas is opsporingsambtenaar en mag ter aanhouding elke plaats betreden (art. 55 lid 2 Sv). Een burger zou dat bij heterdaad ook mogen, maar niet in een woning zonder toestemming van de bewoner (art. 55 lid 1 Sv). Voor de woning heeft Bas een schriftelijke machtiging nodig. De hulpofficier van justitie is bevoegd die machtiging te geven (art. 3 lid 1 onder c Awbi). Het onderzoek aan de kleding mag Bas zelf doen (art. 56 lid 4 Sv). Het bevel tot ophouden voor onderzoek geeft de hulpofficier of de officier van justitie aan wie Kai is voorgeleid (art. 56a lid 1 Sv).",
+        kernpunten: [
+          {
+            id: "c10-b1",
+            label: "Machtiging tot binnentreden door de hulpofficier van justitie (art. 3 Awbi)",
+            patronen: ["hulpofficier", "hovj", "art\\. 3", "artikel 3"],
+            toelichting:
+              "Art. 3 lid 1 Awbi: bevoegd tot het geven van een machtiging tot binnentreden zijn onder meer de officier van justitie en de hulpofficier van justitie.",
+            bronIds: ["awbi-hovj"],
+          },
+          {
+            id: "c10-b2",
+            label: "Verschil met burger: 'ieder' mag geen woning zonder toestemming betreden (art. 55 lid 1)",
+            patronen: ["55 lid 1", "ieder", "burger", "met uitzondering van een woning"],
+            toelichting:
+              "Art. 55 lid 1 Sv: bij heterdaad van een misdrijf mag ieder ter aanhouding elke plaats betreden, met uitzondering van een woning zonder toestemming van de bewoner. Lid 2 geeft de opsporingsambtenaar die beperking niet.",
+            bronIds: ["sv-55-1", "sv-55-2"],
+          },
+          {
+            id: "c10-b3",
+            label: "Bevel tot ophouden door HOvJ of OvJ na voorgeleiding",
+            patronen: ["56a", "ophouden", "beveel", "bevel"],
+            toelichting:
+              "Art. 56a lid 1 Sv: na de voorgeleiding kan de hulpofficier of de officier van justitie bevelen dat de verdachte wordt opgehouden voor onderzoek.",
+            bronIds: ["sv-56a-1"],
+          },
+        ],
+      },
+      {
+        key: "vorm",
+        modelantwoord:
+          "De machtiging tot binnentreden is schriftelijk en wordt zo mogelijk getoond (art. 2 lid 1 Awbi). Er was geen ernstig en onmiddellijk gevaar, dus de uitzondering van art. 2 lid 3 Awbi geldt niet. Het ophouden duurt ten hoogste negen uur; de tijd tussen middernacht en negen uur 's morgens telt niet mee (art. 56a lid 2). Voor het einde daarvan wordt Kai in vrijheid gesteld of in verzekering gesteld (lid 3). Tijdens het ophouden wordt hij verhoord volgens art. 29 en 29a Sv (lid 5).",
+        kernpunten: [
+          {
+            id: "c10-f1",
+            label: "Schriftelijke machtiging, zo mogelijk getoond; geen uitzondering wegens gevaar",
+            patronen: ["schriftelijk", "getoond", "tonen", "machtiging"],
+            toelichting:
+              "Art. 2 lid 1 Awbi: schriftelijke machtiging, zo mogelijk getoond. Art. 2 lid 3 Awbi (geen machtiging bij ernstig en onmiddellijk gevaar) is hier niet van toepassing.",
+            bronIds: ["awbi-2-1", "awbi-2-3"],
+          },
+          {
+            id: "c10-f3",
+            label: "Maximaal negen uur, nacht telt niet mee; daarna vrijheid of verzekering",
+            patronen: ["negen uur", "9 uur", "middernacht", "in verzekering", "in vrijheid"],
+            toelichting:
+              "Art. 56a lid 2 Sv: ten hoogste negen uur bij een misdrijf waarvoor voorlopige hechtenis is toegelaten; de tijd tussen middernacht en negen uur 's morgens telt niet mee. Lid 3: daarna in vrijheid of in verzekering.",
+            bronIds: ["sv-56a-2", "sv-56a-3"],
+          },
+        ],
+      },
+      {
+        key: "proportionaliteit",
+        modelantwoord:
+          "Het ophouden vindt plaats in het belang van het onderzoek (art. 56a lid 2 Sv). Dat onderzoek omvat onder meer de identificatie, de voorbereiding van het verhoor en het verhoor (lid 4). Zodra het onderzoek dat toelaat, wordt Kai in vrijheid of in verzekering gesteld; de negen uur zijn een maximum, geen standaard (lid 3). Ook bij de voorgeleiding toetst de hulpofficier de noodzaak van verdere vrijheidsbeneming (art. 53 lid 4 Sv).",
+        kernpunten: [
+          {
+            id: "c10-p1",
+            label: "Alleen in het belang van het onderzoek, en zoveel eerder als het onderzoek toelaat",
+            patronen: ["belang van het onderzoek", "zoveel eerder", "zo snel", "maximum", "niet langer", "noodzaak", "proportion", "subsidiar"],
+            toelichting:
+              "Art. 56a lid 2 en lid 3 Sv: ophouden in het belang van het onderzoek, en de verdachte wordt vrijgelaten of in verzekering gesteld zoveel eerder als het onderzoek dat toelaat.",
+            bronIds: ["sv-56a-2", "sv-56a-3", "sv-53-4"],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export const getCasus = (id: string) => CASUS_POOL.find((c) => c.id === id);
