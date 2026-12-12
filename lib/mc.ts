@@ -398,6 +398,43 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
       ["sv-56a-3"]
     ),
   },
+  "c11-inverzekeringstelling": {
+    grondslag: q(
+      "Op welke bepaling berust de bevoegdheid van hulpofficier De Wit om Ilse in verzekering te stellen?",
+      "Art. 57 lid 1 Sv",
+      ["Art. 56a lid 1 Sv, want dat artikel regelt ook de inverzekeringstelling", "Art. 59a lid 1 Sv", "Art. 67 lid 1 Sv, want dat artikel geeft de hulpofficier die bevoegdheid"],
+      "Art. 57 lid 1 Sv: de officier van justitie of de hulpofficier voor wie de verdachte wordt geleid kan, na verhoor, de inverzekeringstelling bevelen. Art. 56a gaat over ophouden, art. 59a over voorgeleiding aan de RC, art. 67 over de gevallen van voorlopige hechtenis.",
+      ["sv-57-1"]
+    ),
+    verdenking: q(
+      "Voor welk soort feit mag een bevel tot inverzekeringstelling worden gegeven?",
+      "Alleen voor een strafbaar feit waarvoor voorlopige hechtenis is toegelaten (art. 58 lid 1 Sv)",
+      ["Voor elk strafbaar feit, als de verdachte ontkent", "Alleen voor misdrijven met een strafmaximum van twaalf jaar of meer", "Alleen als de verdachte geen vaste woonplaats heeft"],
+      "Art. 58 lid 1 Sv: alleen bij een strafbaar feit waarvoor voorlopige hechtenis is toegelaten. Diefstal valt daaronder via art. 67 lid 1 onder a Sv.",
+      ["sv-58-1", "sv-67-1"]
+    ),
+    bevoegd: q(
+      "Wie kan de inverzekeringstelling van Ilse verlengen?",
+      "Alleen de officier van justitie, bij dringende noodzakelijkheid, eenmaal voor ten hoogste drie dagen",
+      ["De hulpofficier van justitie, zo vaak als nodig", "De hulpofficier van justitie, eenmaal voor ten hoogste drie dagen", "De rechter-commissaris, zonder dat de verdachte wordt gehoord"],
+      "Art. 58 lid 2 Sv: verlenging door de officier van justitie, eenmaal, ten hoogste drie dagen, bij dringende noodzakelijkheid. De hulpofficier kan de officier dat voorstellen (lid 3).",
+      ["sv-58-2", "sv-58-3"]
+    ),
+    vorm: q(
+      "Ilse is maandag om 14.00 uur aangehouden. Wanneer moet zij uiterlijk voor de rechter-commissaris worden geleid?",
+      "Uiterlijk vrijdag om 08.00 uur (drie dagen en achttien uur na de aanhouding)",
+      ["Uiterlijk donderdag om 14.00 uur (drie dagen na de aanhouding)", "Uiterlijk vrijdag om 05.00 uur (drie dagen en vijftien uur na de aanhouding)", "Uiterlijk maandag om 14.00 uur (zes dagen na de aanhouding)"],
+      "Art. 59a lid 1 Sv: uiterlijk binnen drie dagen en achttien uur, te rekenen vanaf het tijdstip van de aanhouding.",
+      ["sv-59a-1"]
+    ),
+    proportionaliteit: q(
+      "Het verhoor van de getuigen en het bekijken van de beelden is woensdagochtend klaar. Wat moet er dan gebeuren?",
+      "Ilse wordt in vrijheid gesteld als het belang van het onderzoek dat toelaat, ook al zijn de drie dagen nog niet om",
+      ["Ilse blijft tot het einde van de drie dagen vastzitten, omdat het bevel zo lang geldt", "De inverzekeringstelling wordt automatisch verlengd", "Ilse moet eerst bekennen voordat ze vrij mag"],
+      "Art. 57 lid 5 en art. 58 lid 3 Sv: zodra het belang van het onderzoek het toelaat, gelast de officier of de hulpofficier de invrijheidstelling. De drie dagen zijn een maximum.",
+      ["sv-57-5", "sv-58-3"]
+    ),
+  },
 };
 
 /** Welke aspecten bij 'mix' als meerkeuze worden gesteld: de kennisvragen. De rest blijft open. */

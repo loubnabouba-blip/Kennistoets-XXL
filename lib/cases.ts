@@ -1270,6 +1270,134 @@ export const CASUS_POOL: Casus[] = [
       },
     ],
   },
+  {
+    id: "c11-inverzekeringstelling",
+    titel: "Inverzekeringstelling na laptopdiefstal",
+    niveau: ["hovj", "gemengd"],
+    wetten: ["sv", "sr"],
+    vraag:
+      "Mag hulpofficier van justitie De Wit Ilse in verzekering stellen, en waaraan moet hij en de officier van justitie daarbij voldoen? Werk de vijf aspecten uit.",
+    situatie: [
+      "Maandag om 14.00 uur wordt Ilse (34) op een terras op heterdaad aangehouden voor de diefstal van een laptop uit de tas van een gast. Om 14.20 uur wordt zij voorgeleid aan hulpofficier van justitie De Wit, die haar laat ophouden voor onderzoek.",
+      "Om 22.30 uur is het onderzoek nog niet klaar: twee getuigen moeten nog worden gehoord en de camerabeelden van het terras zijn nog niet bekeken. Ilse ontkent. Haar raadsman is op het bureau aanwezig.",
+      "De Wit overweegt Ilse in verzekering te stellen.",
+    ],
+    bijlage: {
+      titel: "Tijdlijn (fictief)",
+      inhoud:
+        "Ma 14.00 aanhouding op heterdaad (diefstal laptop). Ma 14.20 voorgeleiding HOvJ, ophouden voor onderzoek. Ma 22.30 onderzoek loopt nog: 2 getuigen, camerabeelden. Raadsman aanwezig.",
+    },
+    uitspraken: [],
+    aspecten: [
+      {
+        key: "grondslag",
+        modelantwoord:
+          "De grondslag is art. 57 lid 1 Sv: de officier van justitie of de hulpofficier voor wie de verdachte wordt geleid, of die zelf de verdachte heeft aangehouden, kan, na hem verhoord te hebben, bevelen dat hij tijdens het onderzoek ter beschikking van de justitie zal blijven en daarvoor op een in het bevel aangeduide plaats in verzekering zal worden gesteld. Het feit is diefstal (art. 310 Sr).",
+        kernpunten: [
+          {
+            id: "c11-g1",
+            label: "Art. 57 lid 1 Sv: bevel tot inverzekeringstelling",
+            patronen: ["57", "inverzekeringstelling", "in verzekering"],
+            toelichting:
+              "Art. 57 lid 1 Sv geeft de officier van justitie of de hulpofficier voor wie de verdachte wordt geleid de bevoegdheid, na verhoor, de inverzekeringstelling te bevelen.",
+            bronIds: ["sv-57-1"],
+          },
+        ],
+      },
+      {
+        key: "verdenking",
+        modelantwoord:
+          "Het bevel wordt slechts verleend in geval van een strafbaar feit waarvoor voorlopige hechtenis is toegelaten (art. 58 lid 1 Sv). Diefstal (art. 310 Sr, gevangenisstraf van ten hoogste vier jaren) valt onder art. 67 lid 1 onder a Sv. Daarnaast moet de inverzekeringstelling plaatsvinden in het belang van het onderzoek (art. 57 lid 1): hier moeten nog twee getuigen worden gehoord en camerabeelden worden bekeken.",
+        kernpunten: [
+          {
+            id: "c11-v1",
+            label: "Strafbaar feit waarvoor voorlopige hechtenis is toegelaten (art. 58 lid 1, art. 67)",
+            patronen: ["voorlopige hechtenis", "voorloopige hechtenis", "58", "67", "vier jaar", "vier jaren"],
+            toelichting:
+              "Art. 58 lid 1 Sv: alleen bij een strafbaar feit waarvoor voorlopige hechtenis is toegelaten. Diefstal valt onder art. 67 lid 1 onder a Sv.",
+            bronIds: ["sv-58-1", "sv-67-1", "sr-310"],
+          },
+          {
+            id: "c11-v2",
+            label: "In het belang van het onderzoek (getuigen, camerabeelden)",
+            patronen: ["belang van het onderzoek", "onderzoeksbelang", "getuige", "camera"],
+            toelichting:
+              "Art. 57 lid 1 Sv: inverzekeringstelling vindt plaats in het belang van het onderzoek. Hier: getuigen horen en camerabeelden bekijken.",
+            bronIds: ["sv-57-1"],
+          },
+        ],
+      },
+      {
+        key: "bevoegd",
+        modelantwoord:
+          "De Wit is de hulpofficier voor wie Ilse is geleid, en mag dus het bevel geven (art. 57 lid 1). Hij geeft van zijn bevel onverwijld kennis aan de officier van justitie (lid 4). Verlenging van de inverzekeringstelling kan alleen de officier van justitie bevelen, bij dringende noodzakelijkheid, eenmaal voor ten hoogste drie dagen (art. 58 lid 2). De hulpofficier kan dat niet zelf; hij kan de officier van justitie voorstellen de inverzekeringstelling te verlengen (art. 58 lid 3).",
+        kernpunten: [
+          {
+            id: "c11-b1",
+            label: "HOvJ mag bevelen; onverwijld kennis geven aan de OvJ (art. 57 lid 4)",
+            patronen: ["onverwijld kennis", "kennis aan de officier", "kennisgeving", "57 lid 4", "lid 4"],
+            toelichting:
+              "Art. 57 lid 4 Sv: de hulpofficier geeft van zijn bevel onverwijld kennis aan de officier van justitie.",
+            bronIds: ["sv-57-4"],
+          },
+          {
+            id: "c11-b2",
+            label: "Verlenging alleen door de OvJ, eenmaal, ten hoogste drie dagen, bij dringende noodzakelijkheid",
+            patronen: ["verleng", "dringende noodzakelijkheid", "eenmaal"],
+            toelichting:
+              "Art. 58 lid 2 Sv: bij dringende noodzakelijkheid kan het bevel door de officier van justitie eenmaal voor ten hoogste drie dagen worden verlengd.",
+            bronIds: ["sv-58-2", "sv-58-3"],
+          },
+        ],
+      },
+      {
+        key: "vorm",
+        modelantwoord:
+          "De Wit verhoort Ilse eerst (art. 57 lid 1). Zij mag zich daarbij door haar raadsman laten bijstaan, en de raadsman krijgt de gelegenheid de nodige opmerkingen te maken (lid 2). Van het verhoor maakt De Wit proces-verbaal op, dat bij de processtukken wordt gevoegd (lid 3). Het bevel is gedagtekend en ondertekend (art. 59 lid 1), omschrijft zo nauwkeurig mogelijk het strafbare feit, de grond en de omstandigheden die tot die grond hebben geleid (lid 2), en wijst Ilse met name aan (lid 3). Zij krijgt onverwijld een afschrift (lid 4). Het bevel geldt ten hoogste drie dagen (art. 58 lid 2). Uiterlijk binnen drie dagen en achttien uur na de aanhouding wordt Ilse voor de rechter-commissaris geleid (art. 59a lid 1): aanhouding maandag 14.00 uur, dus uiterlijk vrijdag 08.00 uur.",
+        kernpunten: [
+          {
+            id: "c11-f1",
+            label: "Eerst verhoor, met bijstand van de raadsman; proces-verbaal van het verhoor",
+            patronen: ["verhoor", "verhoord", "raadsman", "opmerkingen", "proces-verbaal", "proces verbaal"],
+            toelichting:
+              "Art. 57 lid 1, 2 en 3 Sv: bevel na verhoor; de verdachte mag zich door een raadsman laten bijstaan, die opmerkingen mag maken; van het verhoor wordt proces-verbaal opgemaakt.",
+            bronIds: ["sv-57-1", "sv-57-2", "sv-57-3"],
+          },
+          {
+            id: "c11-f2",
+            label: "Bevel gedagtekend, ondertekend, met feit, grond en omstandigheden; afschrift onverwijld",
+            patronen: ["gedagtekend", "gedagteekend", "ondertekend", "onderteekend", "afschrift", "omschrijf", "grond"],
+            toelichting:
+              "Art. 59 lid 1 t/m 4 Sv: het bevel is gedagtekend en ondertekend, omschrijft feit, grond en omstandigheden, wijst de verdachte aan, en de verdachte krijgt onverwijld een afschrift.",
+            bronIds: ["sv-59-1", "sv-59-2", "sv-59-3", "sv-59-4"],
+          },
+          {
+            id: "c11-f3",
+            label: "Ten hoogste drie dagen; voor de RC binnen drie dagen en achttien uur na aanhouding",
+            patronen: ["drie dagen", "3 dagen", "achttien uur", "18 uur", "rechter-commissaris", "rechter commissaris", "vrijdag"],
+            toelichting:
+              "Art. 58 lid 2 Sv: ten hoogste drie dagen van kracht. Art. 59a lid 1 Sv: uiterlijk binnen drie dagen en achttien uur na de aanhouding voor de rechter-commissaris. Maandag 14.00 uur + 3 dagen en 18 uur = vrijdag 08.00 uur.",
+            bronIds: ["sv-58-2", "sv-59a-1"],
+          },
+        ],
+      },
+      {
+        key: "proportionaliteit",
+        modelantwoord:
+          "Inverzekeringstelling mag alleen in het belang van het onderzoek (art. 57 lid 1). Zodra dat belang het toelaat, gelast de hulpofficier (art. 58 lid 3) of de officier van justitie (art. 57 lid 5) de invrijheidstelling. Zijn de getuigen gehoord en de beelden bekeken, dan is er geen grond meer om Ilse vast te houden, ook als de drie dagen nog niet om zijn. De termijnen zijn maxima, geen standaard.",
+        kernpunten: [
+          {
+            id: "c11-p1",
+            label: "Invrijheidstelling zodra het onderzoeksbelang dat toelaat",
+            patronen: ["zodra", "invrijheidstelling", "in vrijheid", "maximum", "maxima", "proportion", "subsidiar", "niet langer"],
+            toelichting:
+              "Art. 57 lid 5 en art. 58 lid 3 Sv: zodra het belang van het onderzoek dit toelaat, gelast de officier van justitie of de hulpofficier de invrijheidstelling.",
+            bronIds: ["sv-57-5", "sv-58-3"],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export const getCasus = (id: string) => CASUS_POOL.find((c) => c.id === id);
