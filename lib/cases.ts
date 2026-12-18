@@ -47,11 +47,11 @@ export const CASUS_POOL: Casus[] = [
           },
           {
             id: "c1-g3",
-            label: "Art. 53 Sv (aanhouding bij heterdaad)",
-            patronen: ["\\b53\\b"],
+            label: "Art. 53 lid 1 Sv (aanhouding bij heterdaad)",
+            patronen: ["art(ikel|\\.)?\\s*53", "een ieder"],
             toelichting:
-              "De aanhouding bij ontdekking op heterdaad volgt uit art. 53 Sv.",
-            bronIds: ["sv-53-2"],
+              "Art. 53 lid 1 Sv: bij ontdekking op heterdaad is een ieder bevoegd de verdachte aan te houden; daaronder valt ook de agent. Lid 2 regelt daarna het overbrengen voor voorgeleiding.",
+            bronIds: ["sv-53-1", "sv-53-2"],
           },
         ],
       },
@@ -282,7 +282,7 @@ export const CASUS_POOL: Casus[] = [
     bijlage: {
       titel: "Meldkamerlogboek (fictief)",
       inhoud:
-        "04.12 OvJ-piket gebeld: geen gehoor. 04.17 tweede poging: geen gehoor. 04.21 derde poging via meldkamer: geen gehoor. 04.23 RC-piket telefonisch bereikt: kan niet zelf tijdig ter plaatse komen. 04.22 verdachte weigert toestemming voor betreden woning. Bewoners zijn volgens het drugsteam thuis en alert.",
+        "04.12 OvJ-piket gebeld: geen gehoor. 04.17 tweede poging: geen gehoor. 04.21 derde poging via meldkamer: geen gehoor. 04.22 verdachte weigert toestemming voor betreden woning. 04.23 RC-piket telefonisch bereikt: kan niet zelf tijdig ter plaatse komen. Bewoners zijn volgens het drugsteam thuis en alert.",
     },
     uitspraken: ["ECLI:NL:HR:2015:4"],
     aspecten: [
@@ -460,10 +460,10 @@ export const CASUS_POOL: Casus[] = [
           },
           {
             id: "c4-g2",
-            label: "Art. 53 Sv (aanhouding op heterdaad)",
-            patronen: ["\\b53\\b"],
-            toelichting: "De aanhouding bij ontdekking op heterdaad volgt uit art. 53 Sv.",
-            bronIds: ["sv-53-2"],
+            label: "Art. 53 lid 1 Sv (aanhouding op heterdaad)",
+            patronen: ["art(ikel|\\.)?\\s*53", "een ieder"],
+            toelichting: "Art. 53 lid 1 Sv: bij ontdekking op heterdaad is een ieder bevoegd de verdachte aan te houden; daaronder valt ook de agent. Lid 2 regelt daarna het overbrengen voor voorgeleiding.",
+            bronIds: ["sv-53-1", "sv-53-2"],
           },
           {
             id: "c4-g3",
@@ -483,13 +483,13 @@ export const CASUS_POOL: Casus[] = [
             id: "c4-v1",
             label: "Heterdaad of redelijk vermoeden van schuld",
             patronen: ["heterdaad", "redelijk vermoeden", "\\b27\\b"],
-            toelichting: "De agenten namen het strafbare feit zelf waar; dat is ontdekking op heterdaad.",
-            bronIds: ["sv-53-2", "sv-27-1"],
+            toelichting: "De agenten namen het strafbare feit zelf waar terwijl het begaan werd; dat is ontdekking op heterdaad (art. 128 lid 1 Sv).",
+            bronIds: ["sv-128-1", "sv-27-1"],
           },
           {
             id: "c4-v2",
             label: "Ernstige bezwaren voor onderzoek aan kleding",
-            patronen: ["ernstige bezwaren"],
+            patronen: ["ernstige? bezwar"],
             toelichting: "Art. 56 lid 4 Sv vereist ernstige bezwaren tegen de aangehouden verdachte; lid 1 noemt dat ook.",
             bronIds: ["sv-56-4", "sv-56-1"],
           },
@@ -504,8 +504,8 @@ export const CASUS_POOL: Casus[] = [
             id: "c4-b1",
             label: "Agent houdt zelf aan bij heterdaad",
             patronen: ["agent", "opsporingsambtenaar", "zelf"],
-            toelichting: "Art. 53 Sv geeft de opsporingsambtenaar de bevoegdheid bij ontdekking op heterdaad.",
-            bronIds: ["sv-53-2"],
+            toelichting: "Art. 53 lid 1 Sv: bij ontdekking op heterdaad is een ieder, dus ook de agent, bevoegd de verdachte aan te houden.",
+            bronIds: ["sv-53-1"],
           },
           {
             id: "c4-b2",
@@ -683,7 +683,7 @@ export const CASUS_POOL: Casus[] = [
     vraag:
       "Mogen de agenten Yusuf en Lotte om een identiteitsbewijs vragen en moeten zij dat tonen? Werk de vijf aspecten uit.",
     situatie: [
-      "Na meldingen van overlast surveilleren agenten bij een hangplek. Zij vragen twee jongeren naar hun identiteitsbewijs: Yusuf (17) en Lotte (13). Yusuf zegt dat hij zijn bewijs niet laat zien. Lotte heeft geen bewijs bij zich.",
+      "Na meldingen van overlast surveilleren agenten bij een hangplek. Zij vorderen van twee jongeren inzage in hun identiteitsbewijs: Yusuf (17) en Lotte (13). Yusuf zegt dat hij zijn bewijs niet laat zien. Lotte heeft geen bewijs bij zich.",
     ],
     bijlage: {
       titel: "Aantekening agent (fictief)",
@@ -716,7 +716,7 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "verdenking",
         modelantwoord:
-          "Er is geen verdenking van een strafbaar feit nodig. De vordering moet wel noodzakelijk zijn voor de uitoefening van de politietaak.",
+          "Er is geen verdenking van een strafbaar feit nodig. De vordering moet wel redelijkerwijs noodzakelijk zijn voor de uitoefening van de politietaak (art. 8 lid 1 Pw 2012).",
         kernpunten: [
           {
             id: "c6-v1",
@@ -766,7 +766,7 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "proportionaliteit",
         modelantwoord:
-          "De vordering moet redelijk en noodzakelijk zijn voor de taak: hier is de vraag naar identiteit gekoppeld aan de overlastmeldingen. Bij een jongere onder veertien bestaat geen toonplicht.",
+          "De vordering moet redelijkerwijs noodzakelijk zijn voor de uitoefening van de politietaak: hier is de vraag naar identiteit gekoppeld aan de overlastmeldingen. Bij een jongere onder veertien bestaat geen toonplicht.",
         kernpunten: [
           {
             id: "c6-p1",
@@ -1074,7 +1074,7 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "bevoegd",
         modelantwoord:
-          "Lisa is opsporingsambtenaar. Normaal heeft zij een bevel van de officier van justitie nodig (lid 1). Dat bevel en dat van de hulpofficier zijn binnen de minuut niet te krijgen, dus is Lisa zelf bevoegd (lid 4). Zij had dus niet eerst een hulpofficier hoeven te vinden.",
+          "Lisa is opsporingsambtenaar. Normaal heeft zij een bevel van de officier van justitie nodig (lid 1). Dat bevel en dat van de hulpofficier zijn binnen de minuut niet te krijgen. Omdat geen bevel kon worden afgewacht, mocht zij zelf aanhouden (lid 4).",
         kernpunten: [
           {
             id: "c9-b1",
@@ -1184,7 +1184,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c10-v1",
             label: "Ernstige bezwaren voor het onderzoek aan de kleding (art. 56 lid 4)",
-            patronen: ["ernstige bezwaren"],
+            patronen: ["ernstige? bezwar"],
             toelichting:
               "Onderzoek aan de kleding vereist ernstige bezwaren, een zwaarder criterium dan een redelijk vermoeden van schuld. Hier: eigen waarneming van het feit door de agenten.",
             bronIds: ["sv-56-4"],
@@ -1215,7 +1215,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c10-b2",
             label: "Verschil met burger: 'ieder' mag geen woning zonder toestemming betreden (art. 55 lid 1)",
-            patronen: ["55 lid 1", "ieder", "burger", "met uitzondering van een woning"],
+            patronen: ["55 lid 1", "55, eerste lid", "een ieder", "burger", "met uitzondering van een woning"],
             toelichting:
               "Art. 55 lid 1 Sv: bij heterdaad van een misdrijf mag ieder ter aanhouding elke plaats betreden, met uitzondering van een woning zonder toestemming van de bewoner. Lid 2 geeft de opsporingsambtenaar die beperking niet.",
             bronIds: ["sv-55-1", "sv-55-2"],

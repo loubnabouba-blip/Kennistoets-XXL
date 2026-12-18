@@ -126,7 +126,7 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
     proportionaliteit: q(
       "Waarom is hier aan de dringende noodzakelijkheid en subsidiariteit voldaan?",
       "Er is concreet gevaar dat de voorraad wordt weggemaakt, de OvJ is niet bereikbaar, de RC kan niet zelf tijdig optreden en toestemming is geweigerd",
-      ["Omdat het nacht is", "Omdat de verdachte een bekende van de politie is", "Omdat het om een grote partij gaat"],
+      ["Omdat het nacht is", "Omdat de verdachte een bekende van de politie is", "Alleen omdat het om een grote partij gaat"],
       "De kern is dat er geen lichter middel is: gevaar voor wegmaking, OvJ niet bereikbaar, de RC kan niet zelf tijdig optreden en toestemming is geweigerd. De machtiging van de RC blijft wel vereist.",
       ["sv-97-1"]
     ),
@@ -143,8 +143,8 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
       "Op welke grond mogen de agenten Bakir aanhouden?",
       "Ontdekking op heterdaad van een strafbaar feit",
       ["Alleen met een bevel van de hulpofficier", "Alleen na een veroordeling", "Alleen met toestemming van Bakir"],
-      "De agenten namen het strafbare feit zelf waar. Dat is ontdekking op heterdaad (art. 53 Sv).",
-      ["sv-53-2"]
+      "De agenten namen het strafbare feit zelf waar terwijl het begaan werd. Dat is ontdekking op heterdaad (art. 128 lid 1 Sv); dan is een ieder bevoegd aan te houden (art. 53 lid 1 Sv).",
+      ["sv-128-1", "sv-53-1"]
     ),
     bevoegd: q(
       "Wie mag de kleding van een aangehouden verdachte tegen wie ernstige bezwaren bestaan onderzoeken (art. 56 lid 4 Sv)?",
@@ -223,7 +223,7 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
     ),
     verdenking: q(
       "Is voor het vorderen van inzage van een identiteitsbewijs een verdenking van een strafbaar feit nodig?",
-      "Nee, de vordering moet noodzakelijk zijn voor de uitoefening van de politietaak",
+      "Nee, de vordering moet redelijkerwijs noodzakelijk zijn voor de uitoefening van de politietaak",
       ["Ja, altijd", "Ja, alleen bij heterdaad", "Nee, de agent mag dit volledig vrij doen"],
       "Art. 8 lid 1 Pw 2012 koppelt de vordering aan wat nodig is voor de politietaak.",
       ["pw-8-1"]
@@ -244,7 +244,7 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
     ),
     proportionaliteit: q(
       "Waaraan is de vordering gebonden?",
-      "Ze moet noodzakelijk zijn voor de uitoefening van de politietaak",
+      "Ze moet redelijkerwijs noodzakelijk zijn voor de uitoefening van de politietaak",
       ["Ze mag willekeurig worden gedaan", "Ze mag alleen bij verdenking van een misdrijf", "Ze is nooit toegestaan"],
       "Art. 8 lid 1 Pw 2012 beperkt de vordering tot wat voor de taak nodig is.",
       ["pw-8-1"]
@@ -261,7 +261,7 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
     verdenking: q(
       "Waarop berust hier de verdenking van Daan?",
       "Op een redelijk vermoeden van schuld aan een overtreding (art. 27 Sv), hier door eigen waarneming van de agenten",
-      ["Op een melding van de meldkamer, zonder eigen waarneming", "Op ernstige bezwaren zoals bij aanhouding van een misdrijf", "Op het feit dat hij minderjarig is, ook zonder alcohol"],
+      ["Op een melding van de meldkamer, zonder eigen waarneming", "Op ernstige bezwaren, zoals vereist voor voorlopige hechtenis", "Op het feit dat hij minderjarig is, ook zonder alcohol"],
       "Art. 27 lid 1 Sv: een redelijk vermoeden van schuld uit feiten of omstandigheden. De agenten zien het blikje zelf.",
       ["sv-27-1"]
     ),
@@ -354,7 +354,7 @@ export const MC: Record<string, Partial<Record<AspectKey, MCVraag>>> = {
       ["sv-54-4"]
     ),
     proportionaliteit: q(
-      "Wanneer mag de opsporingsambtenaar zonder bevel aanhouden?",
+      "Buiten heterdaad (art. 54 Sv): wanneer mag de opsporingsambtenaar zonder bevel aanhouden?",
       "Alleen als het bevel van de officier van justitie of de hulpofficier niet kan worden afgewacht",
       ["Altijd, zodra een redelijk vermoeden bestaat", "Alleen als de verdachte heeft bekend", "Alleen overdag"],
       "Art. 54 lid 4 Sv: de bevoegdheid zonder bevel is beperkt tot gevallen waarin afwachten niet kan. Is een bevel wel te krijgen, dan gaat dat voor (subsidiariteit).",
