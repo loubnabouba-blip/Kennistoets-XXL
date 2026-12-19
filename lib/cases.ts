@@ -320,15 +320,15 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "verdenking",
         modelantwoord:
-          "Er is ontdekking op heterdaad van een strafbaar feit. Daarnaast is vereist dat sprake is van dringende noodzakelijkheid en dat het optreden van de rechter-commissaris niet kan worden afgewacht.",
+          "Art. 97 lid 1 Sv vereist ontdekking op heterdaad of verdenking van een misdrijf als omschreven in art. 67 lid 1 Sv. Kaya is op heterdaad aangehouden voor de overdracht in de auto, maar de voorraad in de woning is niet op heterdaad ontdekt. Het dragende haakje is daarom de verdenking van een misdrijf uit art. 67 lid 1: het aanwezig hebben van cocaïne (lijst I) is verboden (art. 2 onder C Opiumwet) en bij opzet strafbaar met gevangenisstraf van ten hoogste zes jaren (art. 10 lid 3 Opiumwet), zodat art. 67 lid 1 onder a Sv van toepassing is. Daarnaast is vereist dat sprake is van dringende noodzakelijkheid en dat het optreden van de rechter-commissaris niet kan worden afgewacht.",
         kernpunten: [
           {
             id: "c3-v1",
-            label: "Heterdaad (of verdenking misdrijf art. 67 lid 1)",
-            patronen: ["heterdaad", "\\b67\\b"],
+            label: "Verdenking van een misdrijf uit art. 67 lid 1 (art. 2 onder C jo. art. 10 lid 3 Opiumwet)",
+            patronen: ["\\b67\\b", "10 lid 3", "zes jaren?"],
             toelichting:
-              "Art. 97 lid 1 Sv geldt bij ontdekking op heterdaad of verdenking van een misdrijf als bedoeld in art. 67 lid 1 Sv.",
-            bronIds: ["sv-97-1"],
+              "Art. 97 lid 1 Sv geldt bij ontdekking op heterdaad of verdenking van een misdrijf als bedoeld in art. 67 lid 1 Sv. De voorraad in de woning is niet op heterdaad ontdekt; wel is er verdenking van opzettelijk aanwezig hebben van een lijst I-middel (art. 2 onder C jo. art. 10 lid 3 Opiumwet, ten hoogste zes jaren), een misdrijf als bedoeld in art. 67 lid 1 onder a Sv.",
+            bronIds: ["sv-97-1", "sv-67-1", "ow-2", "ow-10-3"],
           },
           {
             id: "c3-v2",
@@ -374,7 +374,7 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "vorm",
         modelantwoord:
-          "Voor de doorzoeking is een met redenen omklede machtiging van de rechter-commissaris nodig (art. 97 lid 2 Sv). Heeft de rechter-commissaris de hulpofficier die machtiging verleend, dan is voor het binnentreden in de woning geen machtiging als bedoeld in art. 2 Awbi vereist (art. 97 lid 4 Sv). De algemene Awbi-regel (schriftelijke machtiging, zo mogelijk getoond; art. 2 lid 1) wordt hier dus door art. 97 lid 4 Sv gedekt. De Awbi-uitzondering van lid 3 (ernstig en onmiddellijk gevaar voor de veiligheid van personen of goederen) is voor gevaar van wegmaking van bewijs niet zonder meer aan de orde.",
+          "Voor de doorzoeking van de woning zonder toestemming van de bewoner is een met redenen omklede machtiging van de rechter-commissaris nodig (art. 97 lid 2 Sv). Heeft de rechter-commissaris de hulpofficier die machtiging verleend, dan is voor het binnentreden in de woning geen machtiging als bedoeld in art. 2 Awbi vereist (art. 97 lid 4 Sv). De algemene Awbi-regel (schriftelijke machtiging, zo mogelijk getoond; art. 2 lid 1) wordt hier dus door art. 97 lid 4 Sv gedekt. De Awbi-uitzondering van lid 3 (ernstig en onmiddellijk gevaar voor de veiligheid van personen of goederen) is voor gevaar van wegmaking van bewijs niet zonder meer aan de orde. Art. 97 lid 4 neemt alleen het vereiste van de Awbi-machtiging weg; de overige Awbi-plichten blijven gelden: vooraf legitimeren en het doel meedelen (art. 1 lid 1 Awbi), een schriftelijk verslag op ambtseed of -belofte (art. 10 lid 1 Awbi) en uiterlijk op de vierde dag een afschrift aan de bewoner (art. 11 lid 2 Awbi).",
         kernpunten: [
           {
             id: "c3-f1",
@@ -395,10 +395,18 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c3-f3",
             label: "Uitzondering Awbi lid 3 is hier niet zonder meer van toepassing",
-            patronen: ["lid 3", "ernstig en onmiddellijk gevaar", "uitzondering"],
+            patronen: ["2 lid 3", "2, derde lid", "ernstig en onmiddellijk gevaar", "uitzondering"],
             toelichting:
               "Art. 2 lid 3 Awbi vereist ernstig en onmiddellijk gevaar voor de veiligheid van personen of goederen; toets of dat hier speelt.",
             bronIds: ["awbi-2-3"],
+          },
+          {
+            id: "c3-f4",
+            label: "Awbi blijft verder gelden: legitimeren, doel meedelen, verslag, afschrift aan bewoner",
+            patronen: ["legitime", "doel (mee|mede)", "verslag", "afschrift"],
+            toelichting:
+              "Art. 97 lid 4 Sv neemt alleen het vereiste van een Awbi-machtiging weg. Wie binnentreedt, legitimeert zich vooraf en deelt het doel mee (art. 1 lid 1 Awbi), maakt op ambtseed of -belofte een schriftelijk verslag (art. 10 lid 1 Awbi) en de bewoner krijgt uiterlijk op de vierde dag een afschrift (art. 11 lid 2 Awbi; het vervolg van dat lid, hier niet uitgewerkt, kent een uitzondering).",
+            bronIds: ["awbi-1-1", "awbi-10-1", "awbi-11-2"],
           },
         ],
       },
@@ -597,7 +605,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c5-g2",
             label: "Art. 163 lid 4 en 5 WVW (bloedonderzoek)",
-            patronen: ["lid 4", "vierde lid", "lid 5", "vijfde lid"],
+            patronen: ["lid [45]\\b.*bloed", "bloed.*(lid [45]\\b|vierde lid|vijfde lid)", "(vierde|vijfde) lid.*bloed"],
             toelichting: "Lid 4 regelt de vraag om toestemming; lid 5 het bevel bij weigering.",
             bronIds: ["wvw-163-4", "wvw-163-5"],
           },
@@ -611,7 +619,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c5-v1",
             label: "Verdenking overtreding art. 8 WVW",
-            patronen: ["verdenking", "vermoeden", "verdacht", "\\b8\\b"],
+            patronen: ["verdenking", "vermoeden", "verdacht", "art(ikel|\\.)?\\s*8\\b"],
             toelichting: "Art. 163 lid 1 begint met: bij verdenking dat de bestuurder heeft gehandeld in strijd met art. 8.",
             bronIds: ["wvw-163-1"],
           },
@@ -653,7 +661,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c5-f2",
             label: "Ademonderzoek niet voltooid",
-            patronen: ["niet voltooid", "niet (is )?(gelukt|voltooid)", "geen voltooid", "onvoldoende"],
+            patronen: ["niet voltooid", "niet (is )?(gelukt|voltooid)", "geen voltooid", "niet tot een voltooid", "onvoldoende"],
             toelichting: "Lid 4: onder meer bij een niet voltooid ademonderzoek kan toestemming voor een bloedonderzoek worden gevraagd.",
             bronIds: ["wvw-163-4"],
           },
@@ -700,14 +708,14 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c6-g1",
             label: "Art. 2 Wid (toonplicht)",
-            patronen: ["\\bwid\\b", "identificatieplicht", "\\b2\\b"],
+            patronen: ["\\bwid\\b", "identificatieplicht", "art(ikel|\\.)?\\s*2\\b.*\\b(wid|identificatie)"],
             toelichting: "Art. 2 Wid verplicht ieder vanaf veertien jaar op de eerste vordering een identiteitsbewijs ter inzage aan te bieden.",
             bronIds: ["wid-2"],
           },
           {
             id: "c6-g2",
             label: "Art. 8 Politiewet 2012 (bevoegdheid vorderen)",
-            patronen: ["politiewet", "\\bpw\\b", "\\b8\\b"],
+            patronen: ["politiewet", "\\bpw\\b", "art(ikel|\\.)?\\s*8\\b.*\\b(pw|politiewet)"],
             toelichting: "Art. 8 lid 1 Pw 2012 geeft de politieambtenaar de bevoegdheid tot het vorderen van inzage.",
             bronIds: ["pw-8-1"],
           },
@@ -805,7 +813,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c7-g1",
             label: "Art. 45 lid 1 Alcoholwet (verbod aanwezig hebben)",
-            patronen: ["45", "alcoholwet"],
+            patronen: ["art(ikel|\\.)?\\s*45\\b", "alcoholwet"],
             toelichting:
               "Art. 45 lid 1 Alcoholwet verbiedt personen onder de 18 jaar alcoholhoudende drank aanwezig te hebben in voor publiek toegankelijke plaatsen. Art. 20 is het verstrekkingsverbod voor de verstrekker en dus niet de grondslag voor Daan zelf.",
             bronIds: ["alcw-45-1"],
@@ -1161,7 +1169,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c10-g2",
             label: "Woning zonder toestemming: art. 2 lid 1 Awbi",
-            patronen: ["awbi", "binnentreden", "art\\. 2", "artikel 2"],
+            patronen: ["awbi", "algemene wet op het binnentreden", "machtiging tot binnentreden"],
             toelichting:
               "Art. 2 lid 1 Awbi: voor het binnentreden in een woning zonder toestemming van de bewoner is een schriftelijke machtiging vereist.",
             bronIds: ["awbi-2-1"],
@@ -1233,7 +1241,7 @@ export const CASUS_POOL: Casus[] = [
       {
         key: "vorm",
         modelantwoord:
-          "De machtiging tot binnentreden is schriftelijk en wordt zo mogelijk getoond (art. 2 lid 1 Awbi). Er was geen ernstig en onmiddellijk gevaar, dus de uitzondering van art. 2 lid 3 Awbi geldt niet. Het ophouden duurt ten hoogste negen uur; de tijd tussen middernacht en negen uur 's morgens telt niet mee (art. 56a lid 2). Voor het einde daarvan wordt Kai in vrijheid gesteld of in verzekering gesteld (lid 3). Tijdens het ophouden wordt hij verhoord volgens art. 29 en 29a Sv (lid 5).",
+          "De machtiging tot binnentreden is schriftelijk en wordt zo mogelijk getoond (art. 2 lid 1 Awbi). Er was geen ernstig en onmiddellijk gevaar, dus de uitzondering van art. 2 lid 3 Awbi geldt niet. Het ophouden duurt ten hoogste negen uur; de tijd tussen middernacht en negen uur 's morgens telt niet mee (art. 56a lid 2). Voor het einde daarvan wordt Kai in vrijheid gesteld of in verzekering gesteld (lid 3). Tijdens het ophouden wordt hij verhoord volgens art. 29 en 29a Sv (lid 5). Na het binnentreden maakt Bas op ambtseed of -belofte een schriftelijk verslag (art. 10 lid 1 Awbi). Omdat hij binnentrad krachtens een machtiging van de hulpofficier, gaat het verslag uiterlijk op de vierde dag na het binnentreden naar die hulpofficier en ook naar de officier van justitie (art. 11 lid 1 Awbi). Mevrouw De Vries was niet thuis; zij krijgt uiterlijk op de vierde dag een afschrift, uitgereikt of toegezonden (art. 11 lid 2 Awbi).",
         kernpunten: [
           {
             id: "c10-f1",
@@ -1250,6 +1258,14 @@ export const CASUS_POOL: Casus[] = [
             toelichting:
               "Art. 56a lid 2 Sv: ten hoogste negen uur bij een misdrijf waarvoor voorlopige hechtenis is toegelaten; de tijd tussen middernacht en negen uur 's morgens telt niet mee. Lid 3: daarna in vrijheid of in verzekering.",
             bronIds: ["sv-56a-2", "sv-56a-3"],
+          },
+          {
+            id: "c10-f4",
+            label: "Verslag binnentreden; naar HOvJ en OvJ; afschrift aan bewoner (art. 10 en 11 Awbi)",
+            patronen: ["verslag", "afschrift", "vierde dag"],
+            toelichting:
+              "Art. 10 lid 1 Awbi: schriftelijk verslag op ambtseed of -belofte. Art. 11 lid 1: bij binnentreden krachtens machtiging uiterlijk op de vierde dag naar wie de machtiging gaf; was dat een hulpofficier, dan ook naar de officier van justitie. Art. 11 lid 2: afschrift aan de bewoner uiterlijk op de vierde dag (het vervolg van dat lid, hier niet uitgewerkt, kent een uitzondering).",
+            bronIds: ["awbi-10-1", "awbi-11-1", "awbi-11-2"],
           },
         ],
       },
@@ -1335,7 +1351,7 @@ export const CASUS_POOL: Casus[] = [
           {
             id: "c11-b1",
             label: "HOvJ mag bevelen; onverwijld kennis geven aan de OvJ (art. 57 lid 4)",
-            patronen: ["onverwijld kennis", "kennis aan de officier", "kennisgeving", "57 lid 4", "lid 4"],
+            patronen: ["onverwijld kennis", "kennis aan de officier", "kennisgeving", "57 lid 4", "57, vierde lid"],
             toelichting:
               "Art. 57 lid 4 Sv: de hulpofficier geeft van zijn bevel onverwijld kennis aan de officier van justitie.",
             bronIds: ["sv-57-4"],

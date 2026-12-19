@@ -459,6 +459,67 @@ export const BRONNEN: BronArtikel[] = [
     peildatum: "2026-07-01",
     url: wettenUrl(SV, "59a"),
   },
+  // ---------- Awbi: legitimatie, verslag ----------
+  {
+    id: "awbi-1-1",
+    wet: "Algemene wet op het binnentreden",
+    bwb: AWBI,
+    artikel: "1",
+    lid: "1",
+    tekst:
+      "Degene die bij of krachtens de wet belast is met de opsporing van strafbare feiten of enig ander onderzoek, met de uitvoering van een wettelijk voorschrift of met het toezicht op de naleving daarvan, dan wel een bevoegdheid tot vrijheidsbeneming uitoefent, en uit dien hoofde in een woning binnentreedt, is verplicht zich voorafgaand te legitimeren en mededeling te doen van het doel van het binnentreden. […]",
+    volledig: false,
+    peildatum: "2010-07-01",
+    url: wettenUrl(AWBI, "1"),
+  },
+  {
+    id: "awbi-10-1",
+    wet: "Algemene wet op het binnentreden",
+    bwb: AWBI,
+    artikel: "10",
+    lid: "1",
+    tekst:
+      "Degene die zonder toestemming van de bewoner in een woning is binnengetreden, maakt op zijn ambtseed of -belofte een schriftelijk verslag op omtrent het binnentreden.",
+    volledig: true,
+    peildatum: "2010-07-01",
+    url: wettenUrl(AWBI, "10"),
+  },
+  {
+    id: "awbi-11-1",
+    wet: "Algemene wet op het binnentreden",
+    bwb: AWBI,
+    artikel: "11",
+    lid: "1",
+    tekst:
+      "Indien krachtens een machtiging is binnengetreden, wordt het verslag uiterlijk op de vierde dag na die waarop in de woning is binnengetreden, toegezonden aan degene die de machtiging heeft gegeven. Is de machtiging gegeven door een hulpofficier van justitie, dan wordt het verslag ook aan de officier van justitie toegezonden. […]",
+    volledig: false,
+    peildatum: "2010-07-01",
+    url: wettenUrl(AWBI, "11"),
+  },
+  {
+    id: "awbi-11-2",
+    wet: "Algemene wet op het binnentreden",
+    bwb: AWBI,
+    artikel: "11",
+    lid: "2",
+    tekst:
+      "Een afschrift van het verslag wordt uiterlijk op de vierde dag na die waarop in de woning is binnengetreden, aan de bewoner uitgereikt of toegezonden. […]",
+    volledig: false,
+    peildatum: "2010-07-01",
+    url: wettenUrl(AWBI, "11"),
+  },
+  {
+    id: "ow-10-3",
+    wet: "Opiumwet",
+    bwb: OW,
+    artikel: "10",
+    lid: "3",
+    tekst:
+      "Hij die opzettelijk handelt in strijd met het in artikel 2 onder C, gegeven verbod wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vijfde categorie.",
+    volledig: true,
+    peildatum: "2026-11-26",
+    url: wettenUrl(OW, "10"),
+  },
   // ---------- Sr ----------
   {
     id: "sr-310",
